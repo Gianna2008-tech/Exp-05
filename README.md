@@ -18,6 +18,7 @@ Design database tables for Students, Courses, Enrollment, and Fees.
 ## UML DIAGRAMS:
 # USE CASE DIAGRAM:
 <img width="1217" height="896" alt="image" src="https://github.com/user-attachments/assets/c98a17fb-d642-4ceb-ba63-9196eb2ee186" />
+
 # CLASS DIAGRAM:
 <img width="892" height="707" alt="Screenshot 2026-12-02 153341" src="https://github.com/user-attachments/assets/4c9e5e4d-167a-472a-8e83-95d04ea41a91" />
 
@@ -32,5 +33,6 @@ Design database tables for Students, Courses, Enrollment, and Fees.
 
 # COMMUNICATION DIAGRAM:
 <img width="940" height="636" alt="Screenshot 2026-12-02 153049" src="https://github.com/user-attachments/assets/6a5493c1-60ed-4366-82dd-4a2237123133" />
+
 ## RESULT:
 Thus the Student enrollment management system project was executed and the output was verified.
